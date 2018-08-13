@@ -1,12 +1,15 @@
 # hoverbase
 
-Robotic base based on hoverboard. Main resources:
+Robotic base based on hoverboard.
+
+Main resources:
 
 * https://hackaday.io/project/158256-hoverbot
 
-# CAUTION
-* Make sure it is 3.3v serial as 5v serial will permanently damage your hoverboard motor controller
-* After soldering on the programming header pins, reattach the motor controller to the aluminum heat sink plate.
+## Control board main differences
+
+* Microcontroller GD32F103RCT6 (clone of ST32F103)
+* Board use different gate drivers, possibly FD6288T or IRS2334
 
 List of materials:
 
